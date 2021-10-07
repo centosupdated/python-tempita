@@ -1,7 +1,7 @@
 
 Name:           python-tempita
-Version:        0.5.1
-Release:        29%{?dist}
+Version:        0.5.2
+Release:        2%{?dist}
 Summary:        A very small text templating language
 
 License:        MIT
@@ -53,6 +53,15 @@ Tempita is a small templating language for text substitution.
 %{python3_sitelib}/*.egg-info/
 
 %changelog
+* Fri Jul 23 2021 Fedora Release Engineering <releng@fedoraproject.org> - 0.5.2-2
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
+
+* Wed Jul 07 2021 Joel Capitao <jcapitao@redhat.com> - 0.5.2-1
+- Update to 0.5.2
+
+* Thu Jun 03 2021 Python Maint <python-maint@redhat.com> - 0.5.1-30
+- Rebuilt for Python 3.10
+
 * Wed Jan 27 2021 Fedora Release Engineering <releng@fedoraproject.org> - 0.5.1-29
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_34_Mass_Rebuild
 
